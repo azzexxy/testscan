@@ -1,0 +1,71 @@
+[
+  {
+    "id": "marktplaats",
+    "name": "Marktplaats",
+    "countries": ["NL"],
+    "currency": "EUR",
+    "baseUrl": "https://www.marktplaats.nl",
+    "searchUrl": "https://www.marktplaats.nl/l/telecommunicatie/mobiele-telefoons-telefoons-android/q/{query}/#f:10882|PriceCentsFrom:{minCents}|PriceCentsTo:{maxCents}",
+    "strategy": "selectors",
+    "item": "li.hz-Listing",
+    "title": ".hz-Listing-title",
+    "price": ".hz-Listing-price",
+    "link": "a.hz-Listing-coverLink",
+    "image": "img",
+    "location": ".hz-Listing-distance-label, .hz-Listing-location"
+  },
+  {
+    "id": "kleinanzeigen",
+    "name": "Kleinanzeigen",
+    "countries": ["DE"],
+    "currency": "EUR",
+    "baseUrl": "https://www.kleinanzeigen.de",
+    "searchUrl": "https://www.kleinanzeigen.de/s-handy-telefon/preis:{min}:{max}/{query}/k0c173",
+    "strategy": "selectors",
+    "item": "article.aditem",
+    "title": ".text-module-begin a",
+    "price": ".aditem-main--middle--price-shipping--price",
+    "link": ".text-module-begin a",
+    "image": "img",
+    "location": ".aditem-main--top--left"
+  },
+  {
+    "id": "gumtree",
+    "name": "Gumtree",
+    "countries": ["GB", "AU"],
+    "currency": "GBP",
+    "baseUrl": "https://www.gumtree.com",
+    "searchUrl": "https://www.gumtree.com/search?search_category=mobile-phones&q={query}&min_price={min}&max_price={max}&search_location={postal}&distance={radiusMi}",
+    "strategy": "selectors",
+    "item": "article[data-q='search-result']",
+    "title": "[data-q='tile-title']",
+    "price": "[data-q='tile-price']",
+    "link": "a",
+    "image": "img",
+    "location": "[data-q='tile-location']"
+  },
+  {
+    "id": "olx",
+    "name": "OLX",
+    "countries": ["PL", "PT", "RO", "BG", "UA", "KZ", "IN", "ZA", "BR"],
+    "currency": "PLN",
+    "baseUrl": "https://www.olx.pl",
+    "searchUrl": "https://www.olx.pl/elektronika/telefony/q-{query}/?search%5Bfilter_float_price%3Afrom%5D={min}&search%5Bfilter_float_price%3Ato%5D={max}",
+    "strategy": "selectors",
+    "item": "div[data-cy='l-card']",
+    "title": "h4, h6",
+    "price": "p[data-testid='ad-price']",
+    "link": "a",
+    "image": "img",
+    "location": "p[data-testid='location-date']"
+  },
+  {
+    "id": "wallapop",
+    "name": "Wallapop",
+    "countries": ["ES", "IT", "PT"],
+    "currency": "EUR",
+    "baseUrl": "https://es.wallapop.com",
+    "searchUrl": "https://es.wallapop.com/app/search?keywords={query}&min_sale_price={min}&max_sale_price={max}&category_ids=24200",
+    "strategy": "jsonld"
+  }
+]

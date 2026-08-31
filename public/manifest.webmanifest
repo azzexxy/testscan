@@ -1,0 +1,21 @@
+{
+  "name": "PhoneScout — cheap phone finder",
+  "short_name": "PhoneScout",
+  "description": "Scans marketplaces for underpriced phones and notifies you the moment one appears.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "categories": ["shopping", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My alerts", "url": "/alerts" },
+    { "name": "Settings", "url": "/settings" }
+  ]
+}
